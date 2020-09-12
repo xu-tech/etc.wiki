@@ -2,6 +2,6 @@
 
 * [[杂记]]
    * [[docker]]
-     * [[[ml memo](aa)]]
+     * [[[ml memo](https://github.com/xu-tech/etc/wiki/ml-memo)]]
 
    *[[ dd ]]
