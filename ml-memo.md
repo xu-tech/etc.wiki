@@ -8,6 +8,11 @@ jupyter notebook --notebook-dir=/opt/notebooks --ip='0.0.0.0' --no-browser --all
 ```
 
 
+with gui
+
+```
+docker run -it -e DISPLAY=192.168.0.3:0  -v /Users/xu/local-docker/mini-data-set:/opt/notebooks   -v /tmp/.X11-unix:/tmp/.X11-unix ml-bash /bin/bash
+```
 
 ## nginx
 
