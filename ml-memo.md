@@ -3,6 +3,9 @@
 
 
 ```
+docker run -it --net=host --env="DISPLAY" --volume="$HOME/.Xauthority:/root/.Xauthority:rw" -v /opt/notebooks:/opt/notebooks  ml-alpha /bin/bash
+
+
 docker run -it -p 8888:8888 -v /opt/notebooks:/opt/notebooks  ml-env /bin/bash
 jupyter notebook --notebook-dir=/opt/notebooks --ip='0.0.0.0' --no-browser --allow-root
 ```
