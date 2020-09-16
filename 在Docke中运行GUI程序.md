@@ -28,17 +28,17 @@
           config.ssh.forward_x11 = true
 
    2.   vm设定为gui模式
-          在 【config.vm.provider "virtualbox" do |vb|】 中设定：
+           在「config.vm.provider "virtualbox" do |vb|」中设定： <br>
           vb.gui = true
 
 
 *  在vm上安装XServer
 
-       `sudo apt-get -y install xserver-xorg`
+`sudo apt-get -y install xserver-xorg`
 
 ### docker启动时，配置相关环境
 
-    `docker run -it --net=host --env="DISPLAY" --volume="$HOME/.Xauthority:/root/.Xauthority:rw" ... `
+`docker run -it --net=host --env="DISPLAY" --volume="$HOME/.Xauthority:/root/.Xauthority:rw" ... `
 
 
 ### 使用ssh时
