@@ -32,8 +32,6 @@ services:
       ports:
         - "3306:3306"
 
-      - "3003:3306"
-
     webserver:
       image: nginx:alpine
       container_name: env-webserver
