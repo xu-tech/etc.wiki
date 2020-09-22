@@ -1,5 +1,6 @@
 
-- docker file
+## docker file
+-------
 
 
 ```
@@ -61,7 +62,9 @@ services:
 ```
 
 
-- php-fpm docker 環境
+##  php-fpm docker 環境
+
+---------
 
 >其中有xdebug的相关设定，<br>
 
