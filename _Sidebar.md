@@ -7,5 +7,5 @@
    
 
    *[[ php ]]
-     * [[[symfony sample](https://github.com/xu-tech/etc/wiki/ml-memo)]]
+     * [[[symfony sample](https://github.com/xu-tech/etc/wiki/Symfony-sample-memo)]]
 
